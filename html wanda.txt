@@ -1,0 +1,210 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wanda Maximoff - Feiticeira Escarlate</title>
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body{
+    background:#0d1117;
+    color:#fff;
+    line-height:1.6;
+}
+
+
+header{
+    background:linear-gradient(135deg,#8b0000,#ff003c);
+    padding:40px;
+    text-align:center;
+}
+
+
+header h1{
+    font-size:3rem;
+}
+
+
+header p{
+    font-size:1.2rem;
+    opacity:.9;
+}
+
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:30px;
+}
+
+
+.card{
+    background:#161b22;
+    border-radius:15px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 0 15px rgba(255,0,60,.3);
+}
+
+
+.profile{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+
+.profile img{
+    width:300px;
+    border-radius:15px;
+}
+
+
+.info{
+    flex:1;
+}
+
+
+.info h2{
+    color:#ff4d6d;
+    margin-bottom:15px;
+}
+
+
+ul{
+    list-style:none;
+}
+
+
+ul li{
+    padding:6px 0;
+}
+
+
+h3{
+    color:#ff4d6d;
+    margin-bottom:10px;
+}
+
+
+.power{
+    margin-bottom:15px;
+    padding:15px;
+    background:#21262d;
+    border-left:4px solid #ff003c;
+}
+
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#161b22;
+    margin-top:40px;
+}
+</style>
+</head>
+<body>
+
+
+<header>
+    <h1>Wanda Maximoff</h1>
+    <p>A Feiticeira Escarlate</p>
+</header>
+
+
+<div class="container">
+
+
+    <div class="card profile">
+        <img src="https://upload.wikimedia.org/wikipedia/en/9/97/Wanda_Maximoff_%28Elizabeth_Olsen%29.jpg" alt="Wanda Maximoff">
+
+
+        <div class="info">
+            <h2>Informações Gerais</h2>
+            <ul>
+                <li><strong>Nome:</strong> Wanda Maximoff</li>
+                <li><strong>Codinome:</strong> Feiticeira Escarlate</li>
+                <li><strong>Espécie:</strong> Bruxa</li>
+                <li><strong>Nascimento:</strong> 10 de Fevereiro de 1989</li>
+                <li><strong>Origem:</strong> Sokóvia</li>
+                <li><strong>Afiliação:</strong> Vingadores</li>
+                <li><strong>Atriz:</strong> Elizabeth Olsen</li>
+            </ul>
+        </div>
+    </div>
+
+
+    <div class="card">
+        <h3>Biografia</h3>
+        <p>
+            Wanda Maximoff nasceu em Sokóvia ao lado de seu irmão gêmeo,
+            Pietro Maximoff. Após perder os pais durante a guerra,
+            participou de experimentos envolvendo a Joia da Mente,
+            despertando poderes extraordinários. Inicialmente aliada de
+            Ultron, posteriormente juntou-se aos Vingadores.
+        </p>
+
+
+        <p>
+            Ao longo de sua jornada enfrentou perdas profundas,
+            incluindo a morte de Visão. Em Westview, seus poderes
+            evoluíram drasticamente, revelando sua verdadeira identidade
+            como a lendária Feiticeira Escarlate.
+        </p>
+    </div>
+
+
+    <div class="card">
+        <h3>Poderes e Habilidades</h3>
+
+
+        <div class="power">
+            <strong>Telecinese</strong>
+            <p>Capacidade de mover, controlar e destruir objetos usando energia psíquica.</p>
+        </div>
+
+
+        <div class="power">
+            <strong>Manipulação da Realidade</strong>
+            <p>Altera a realidade ao seu redor através da poderosa Magia do Caos.</p>
+        </div>
+
+
+        <div class="power">
+            <strong>Controle Mental</strong>
+            <p>Pode influenciar pensamentos, emoções e memórias.</p>
+        </div>
+
+
+        <div class="power">
+            <strong>Campos de Força</strong>
+            <p>Criação de barreiras mágicas extremamente resistentes.</p>
+        </div>
+
+
+        <div class="power">
+            <strong>Magia do Caos</strong>
+            <p>Uma das formas mais poderosas de magia do multiverso.</p>
+        </div>
+    </div>
+
+
+</div>
+
+
+<footer>
+    <p>Marvel Cinematic Universe • Página de fã da Wanda Maximoff</p>
+</footer>
+
+
+</body>
+</html>
